@@ -1,0 +1,11 @@
+Image,Predicted Class,Confidence
+plane.jpeg,airplane,0.9842645525932312
+dog.jpeg,dog,0.5572531819343567
+cat.jpeg,cat,0.8792240619659424
+deer.jpeg,deer,0.8089180588722229
+bird.jpeg,bird,0.997936487197876
+ship.jpeg,Error,0.0
+frog.jpeg,frog,0.9990119934082031
+car.jpeg,automobile,0.9980530738830566
+airplane.jpeg,Error,0.0
+truck.jpeg,truck,0.99790358543396

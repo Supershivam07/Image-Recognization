@@ -1,0 +1,11 @@
+Image,Predicted Class,Confidence/Error
+plane.jpeg,airplane,0.98426455
+dog.jpeg,dog,0.5572532
+cat.jpeg,cat,0.87922406
+deer.jpeg,deer,0.80891806
+bird.jpeg,bird,0.9979365
+ship.jpeg,Error,[Errno 2] No such file or directory: '/content/ship.jpeg'
+frog.jpeg,frog,0.999012
+car.jpeg,automobile,0.9980531
+airplane.jpeg,Error,[Errno 2] No such file or directory: '/content/airplane.jpeg'
+truck.jpeg,truck,0.9979036
